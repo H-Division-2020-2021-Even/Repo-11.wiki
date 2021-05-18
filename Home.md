@@ -1,4 +1,4 @@
- SL.NO            QUESTIONS                                    ANSWER                     OBJECTIVE/CONSTARINT/FUNCTION
+ SL.NO            QUESTIONS                                     ANSWER                         OBJECTIVE/CONSTARINT/FUNCTION
   1.       What should be the dimensions of the machine      1.5*1.5*1.5 feet                  constraint
   2.       Should the machine be automatic or manual          automatic                        objective
   3.       How many boxes it should transfer within minute     4-7boxes                        objective
