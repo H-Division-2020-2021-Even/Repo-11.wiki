@@ -1,1 +1,0 @@
-# pertinent information gathering
