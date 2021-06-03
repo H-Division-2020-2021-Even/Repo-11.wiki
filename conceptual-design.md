@@ -1,1 +1,31 @@
-c
+# Establishing functions
+Table with identified functions
+
+|sl.no|Functions|
+|-----|---------|
+|1.|Starting the machine with an indicator|
+|2.|Sense the objects kept on it|
+|3.|Sensing the weight of the boxes|
+|4.|Transferring the boxes according to the speed set|
+|5.|Indicating the completion of one cycle|
+
+# Function tree
+
+
+# Sub-systems identified
+1. Handle the box
+2. Box transfer
+3. Indications
+
+# Morphological Chart
+|sl.no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
+|-----|------------|-------|-------|-------|-------|
+|1.|Sensing boxes|Infrared Sensor![](https://5.imimg.com/data5/CY/LS/QT/SELLER-7726776/ir-sensor-500x500.jpg)|Proximity Sensor![](https://5.imimg.com/data5/NU/DJ/MY-73431267/sick-inductive-sensor-ime12-500x500.jpg)|Ultrasonic Sensor![](https://5.imimg.com/data5/BS/PN/MY-66278010/hc-sr04-ultrasonic-sensor-module-500x500.jpg)|Electric sensors![](https://image.made-in-china.com/2f0j00ajcTrdYkhsoI/Julong-Z3j-Ds50e3-Photo-Electric-Sensors.jpg)| 
+|2.|Box movement|Conveyer belt![](https://5.imimg.com/data5/FU/SB/PV/SELLER-55304290/conveyor-belt-system-500x500.jpg)|Roller conveyer![](https://scaletronicglobal.com/wp-content/uploads/2017/05/Scaletronic-Standard-Roller-Conveyor-module.jpg)|Chute conveyer![](https://4.imimg.com/data4/RR/EG/MY-16676180/chute-conveyor-500x500.jpg)|
+|3.|Placing boxes|Robotic arm![](https://static.generation-robots.com/13354-product_cover/reactorx-200-robot-arm.jpg)|Slider![](https://cdn.shopify.com/s/files/1/0257/2366/6511/files/Proaim-Inertia-2ft-Fluid-Motion-Video-Slider-1.jpg?211)|
+|4.|Completion indiactor|Beep sound![](https://i.ytimg.com/vi/BjNeNobdMaA/maxresdefault.jpg)|LCD screen display![](https://upload.wikimedia.org/wikipedia/commons/f/fa/MK38527_LED_Display.jpg)|LED indicator![](https://www.dnatechindia.com/image/cache/catalog/red%20indicators-500x500.jpg)| 
+
+# Concept generation
+concept 1:
+
+
