@@ -10,6 +10,11 @@ Table with identified functions
 |5.|Indicating the completion of one cycle|
 
 # Function tree
+|Handle the Box|Box transfer|Indicator|
+|--------------|------------|---------|
+|1)sense the size of the box|1)Speed|1)Start|
+|2)sense the weight|2)Gap and time internal|2)Undesired box|
+|3)Placing of the boxes in decided places||3)Completion|
 
 
 # Sub-systems identified
