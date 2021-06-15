@@ -82,6 +82,8 @@ A working box transfer machine model consisting of wooden frame and simple mecha
 
 * https://6river.com/what-is-a-conveyor-system/
 
+### MARKETS AND SHOPS : 
+
 Local market places : 
 
 *  https://g.co/kgs/rZPHL1
