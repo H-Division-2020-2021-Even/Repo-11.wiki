@@ -52,3 +52,30 @@ A conveyor system is a fast and efficient mechanical handling apparatus for auto
 
 
 ![3](https://user-images.githubusercontent.com/83597430/122100289-a4965600-ce30-11eb-9d0f-33061f202a96.jpeg)
+
+
+## DIY PROJECTS
+A working box transfer machine model consisting of wooden frame and simple mechanism . We are  thinking in taking this project as a reference and do some better machine.
+
+![DIY](https://in.images.search.yahoo.com/search/images;_ylt=Awrxi8tB7chg8B0AnCu7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=box+transport+mechanism&fr2=piv-web&fr=mcafee#id=23&iurl=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F79%2F0e%2Fbe%2F790ebeb9fe368a3d27d702647807d659.jpg&action=click)
+
+|sl.no| Components| Principle|
+|-----|-----------|----------|
+|1|DC motor| Electro magnetism/runs the mechanism|
+|2|Metal frame(body)| provide a structure and support to other components|
+|3|Metal linkages| Converts rotary motion of DC motor to linear motion|
+|4|Bearings|Reduces friction and supports and supports axial and radical loads|
+|5|Power sources| Supplies power to machine|
+|6|Fixers|Holds the linkage intact|
+|7|Electrical components(sensors, indicators, wiring items)|sensing , indicating ,wiring etc|
+
+
+### REFERENCES FOR STUDY : 
+https://www.bbc.co.uk/bitesize/guides/zbt26yc/revision/3
+
+https://www.google.com/url?sa=t&source=web&rct=j&url=http://data.conferenceworld.in/ICSTM7/18.pdf&ved=2ahUKEwjCsP-Tn5rxAhXS73MBHXVlCr8QFjAEegQIGxAC&usg=AOvVaw2cyCcFaTdfa3JMUVOLPCzT&cshid=1623780899279
+
+https://www.google.com/url?sa=t&source=web&rct=j&url=http://ijariie.com/AdminUploadPdf/DEVELOPMENT_OF_BOX_TRANSPORT_MECHANISM_ijariie8138.pdf&ved=2ahUKEwjY_pDNn5rxAhWjILcAHZnGDqYQFjAIegQIEhAC&usg=AOvVaw1a2y34jzRSFlsCwVKR6L1s
+
+
+https://youtu.be/tDLof06nBjU
