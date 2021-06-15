@@ -1,4 +1,8 @@
 # Function cluster
+![fc final](https://user-images.githubusercontent.com/83597430/122095903-8e39cb80-ce2b-11eb-87ac-9d4dd5be9147.jpeg)
+
+
+
 
 
 # Weights to the objective
