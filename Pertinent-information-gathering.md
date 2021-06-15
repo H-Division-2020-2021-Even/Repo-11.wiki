@@ -50,4 +50,4 @@ https://user-images.githubusercontent.com/83597430/122100163-803a7980-ce30-11eb-
 
 3) ### Conveyors : 
 A conveyor system is a fast and efficient mechanical handling apparatus for automatically transporting loads and materials within an area. This system minimizes human error, lowers workplace risks and reduces labor costs — among other benefits. They are useful in helping to move bulky or heavy items from one point to another. A conveyor system may use a belt, wheels, rollers, or a chain to transport objects.
-
+![3](https://user-images.githubusercontent.com/83597430/122100289-a4965600-ce30-11eb-9d0f-33061f202a96.jpeg)
