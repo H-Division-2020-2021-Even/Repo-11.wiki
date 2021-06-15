@@ -71,27 +71,28 @@ A working box transfer machine model consisting of wooden frame and simple mecha
 
 
 ### REFERENCES FOR STUDY : 
-https://www.bbc.co.uk/bitesize/guides/zbt26yc/revision/3
+* https://www.bbc.co.uk/bitesize/guides/zbt26yc/revision/3
 
-https://www.google.com/url?sa=t&source=web&rct=j&url=http://data.conferenceworld.in/ICSTM7/18.pdf&ved=2ahUKEwjCsP-Tn5rxAhXS73MBHXVlCr8QFjAEegQIGxAC&usg=AOvVaw2cyCcFaTdfa3JMUVOLPCzT&cshid=1623780899279
+* https://www.google.com/url?sa=t&source=web&rct=j&url=http://data.conferenceworld.in/ICSTM7/18.pdf&ved=2ahUKEwjCsP-Tn5rxAhXS73MBHXVlCr8QFjAEegQIGxAC&usg=AOvVaw2cyCcFaTdfa3JMUVOLPCzT&cshid=1623780899279
 
-https://www.google.com/url?sa=t&source=web&rct=j&url=http://ijariie.com/AdminUploadPdf/DEVELOPMENT_OF_BOX_TRANSPORT_MECHANISM_ijariie8138.pdf&ved=2ahUKEwjY_pDNn5rxAhWjILcAHZnGDqYQFjAIegQIEhAC&usg=AOvVaw1a2y34jzRSFlsCwVKR6L1s
+* https://www.google.com/url?sa=t&source=web&rct=j&url=http://ijariie.com/AdminUploadPdf/DEVELOPMENT_OF_BOX_TRANSPORT_MECHANISM_ijariie8138.pdf&ved=2ahUKEwjY_pDNn5rxAhWjILcAHZnGDqYQFjAIegQIEhAC&usg=AOvVaw1a2y34jzRSFlsCwVKR6L1s
 
 
-https://youtu.be/tDLof06nBjU
+* https://youtu.be/tDLof06nBjU
 
-https://6river.com/what-is-a-conveyor-system/
+* https://6river.com/what-is-a-conveyor-system/
 
 Local market places : 
 
- https://g.co/kgs/rZPHL1
+*  https://g.co/kgs/rZPHL1
 
- https://g.co/kgs/rZPHL1
+*  https://g.co/kgs/rZPHL1
 
 online markets : 
-https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.eleczo.com/&ved=2ahUKEwjd69W3o5rxAhWb3jgGHem5C0gQFjADegQIAxAC&usg=AOvVaw3zNELlyy-B-Wiukpc-Lsjs
+
+* https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.eleczo.com/&ved=2ahUKEwjd69W3o5rxAhWb3jgGHem5C0gQFjADegQIAxAC&usg=AOvVaw3zNELlyy-B-Wiukpc-Lsjs
 
 
-https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.bestofelectricals.com/&ved=2ahUKEwi40tTrpprxAhVo63MBHckaBuUQFjABegQIHhAC&usg=AOvVaw1KlDax02F3BU4QBYHhmlON
+* https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.bestofelectricals.com/&ved=2ahUKEwi40tTrpprxAhVo63MBHckaBuUQFjABegQIHhAC&usg=AOvVaw1KlDax02F3BU4QBYHhmlON
 
-https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.amazon.in/Electrical-Home-Accessories/b%3Fie%3DUTF8%26node%3D4286641031&ved=2ahUKEwi40tTrpprxAhVo63MBHckaBuUQFjAWegQIDBAC&usg=AOvVaw3PaWtEUrOJZ6rVS3MdglBX
+* https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.amazon.in/Electrical-Home-Accessories/b%3Fie%3DUTF8%26node%3D4286641031&ved=2ahUKEwi40tTrpprxAhVo63MBHckaBuUQFjAWegQIDBAC&usg=AOvVaw3PaWtEUrOJZ6rVS3MdglBX
