@@ -17,3 +17,4 @@
 |Portability|3|-|Datum|+|0|
 |Use of standard parts|6|+|Datum|0|-|
 |Cost|5|-|0|0|0|
+|+ score||
