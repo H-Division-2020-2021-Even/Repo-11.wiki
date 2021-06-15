@@ -27,3 +27,9 @@
 |+ score||0|0|12|12|
 |- score||14|0|31|46|
 |Final score||-14|0|-19|-24|
+
+
+Justification
+cost - our one of main objective was to make a machine which  is affordable to small scale industries . So we gave that weightage to design considering the above point.We selected design 2 because it doesn't involve any costly components and the equipments are easily available alcompared to other design.
+
+Safety- safety is a very important factor which should be kept in a mind while designing any machine .. Even though the box transfer machine is very safe to use  . We have given importance to safety alsoDesign 1 and design 2 is more safer to use ..so we have given good points to it.
