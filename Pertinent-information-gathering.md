@@ -46,6 +46,7 @@ Four bar linkage plays the vital role in box transfer machine . Four bar linkage
 Parallel motion linkages or push/pull linkages use two fixed pivots to make the input and output travel in the same direction, through a link arm. Each fixed pivot has a moving pivot on either side, allowing the movement and power to go backwards and forwards. Changing the placing of the fixed pivots changes the amount of force exerted, while keeping the direction the same. For example, a toolbox with drawers opens up effectively using parallel motion linkages.
 
 
+https://user-images.githubusercontent.com/83597430/122100163-803a7980-ce30-11eb-9406-abfcf669d6f0.mp4
 
 3) ### Conveyors : 
 A conveyor system is a fast and efficient mechanical handling apparatus for automatically transporting loads and materials within an area. This system minimizes human error, lowers workplace risks and reduces labor costs — among other benefits. They are useful in helping to move bulky or heavy items from one point to another. A conveyor system may use a belt, wheels, rollers, or a chain to transport objects.
