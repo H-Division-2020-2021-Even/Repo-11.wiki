@@ -38,5 +38,5 @@
 
 4)Use of standard parts - Using standard parts for building any machine is very important to ensure long life and easy use of machine under different circumstances like temperature , pressure , heat , hammering etc . So we have given the weights according to it,So we have given points to the design according to the types of parts used and it's importance in mechanism.
 
-
-
+5) Ease of use - The most important objective of this project is to do the job of transferring packages without any physical  effort . So the machine should be user friendly and don't require any higher technical knowledge to operate it .
+We have given the points to the design keeping in mind the efforts or involvement of people in operating this machine
