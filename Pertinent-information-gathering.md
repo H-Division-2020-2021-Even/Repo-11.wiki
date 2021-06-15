@@ -57,7 +57,7 @@ A conveyor system is a fast and efficient mechanical handling apparatus for auto
 ## DIY PROJECTS
 A working box transfer machine model consisting of wooden frame and simple mechanism . We are  thinking in taking this project as a reference and do some better machine.
 
-![DIY](https://in.images.search.yahoo.com/search/images;_ylt=Awrxi8tB7chg8B0AnCu7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=box+transport+mechanism&fr2=piv-web&fr=mcafee#id=23&iurl=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F79%2F0e%2Fbe%2F790ebeb9fe368a3d27d702647807d659.jpg&action=click)
+![Box transfer machine](https://i.pinimg.com/originals/79/0e/be/790ebeb9fe368a3d27d702647807d659.jpg)
 
 |sl.no| Components| Principle|
 |-----|-----------|----------|
@@ -80,4 +80,13 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=http://ijariie.com/AdminUpl
 
 https://youtu.be/tDLof06nBjU
 
-Online marketing: https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.eleczo.com/&ved=2ahUKEwjd69W3o5rxAhWb3jgGHem5C0gQFjADegQIAxAC&usg=AOvVaw3zNELlyy-B-Wiukpc-Lsjs
+https://6river.com/what-is-a-conveyor-system/
+
+Local market places : 
+
+ https://g.co/kgs/rZPHL1
+
+ https://g.co/kgs/rZPHL1
+
+online markets : 
+https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.eleczo.com/&ved=2ahUKEwjd69W3o5rxAhWb3jgGHem5C0gQFjADegQIAxAC&usg=AOvVaw3zNELlyy-B-Wiukpc-Lsjs
