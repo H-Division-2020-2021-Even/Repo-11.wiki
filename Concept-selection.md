@@ -12,11 +12,11 @@
 
 |Design objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|7||||||
-|Ease of use|8|||||
-|Portability|3|||||
-|Use of standard parts|6|||||
-|Cost|5|||||
-|+ score||||||
-|- score||||||
-|Final score||||||
+|Safety|7|0|DATUM|-|--||
+|Ease of use|8|-|DATUM|-|--|
+|Portability|3|0|DATUM|--|--|
+|Use of standard parts|6|-|DATUM|++|++|
+|Cost|5|0|DATUM|--|--|
+|+ score||0|0|12|12|
+|- score||14|0|31|46|
+|Final score||-14|0|-19|-24|
