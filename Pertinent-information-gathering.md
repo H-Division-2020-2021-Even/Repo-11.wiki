@@ -90,3 +90,8 @@ Local market places :
 
 online markets : 
 https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.eleczo.com/&ved=2ahUKEwjd69W3o5rxAhWb3jgGHem5C0gQFjADegQIAxAC&usg=AOvVaw3zNELlyy-B-Wiukpc-Lsjs
+
+
+https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.bestofelectricals.com/&ved=2ahUKEwi40tTrpprxAhVo63MBHckaBuUQFjABegQIHhAC&usg=AOvVaw1KlDax02F3BU4QBYHhmlON
+
+https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.amazon.in/Electrical-Home-Accessories/b%3Fie%3DUTF8%26node%3D4286641031&ved=2ahUKEwi40tTrpprxAhVo63MBHckaBuUQFjAWegQIDBAC&usg=AOvVaw3PaWtEUrOJZ6rVS3MdglBX
