@@ -14,6 +14,8 @@ It is the most wide spread type of conveyor used in the industries now a days. T
 And some other advantages of this conveyor belt is that they have long service life, more energy saving , more efficient and their path can consist of curves.
 
 
+
+
 2) ### Roller conveyor belts :
 The name itself suggest that kind of conveyor belts consists of the roller whose size is based on the production requirements. These kind of conveyor belts are suited for heavy load and high speed movement of the load. These kinds of conveyors are more durable and reliable. And they are said to be labour saving systems that allows the transfer of large amount of load at very short time . These are widely used in industries , ships etc , as they are less expensive and are most versatile. Here the load is conveyed on the rollers and hence loads of any shape large or small , light or heavy can be transported easily.
 ### Their applications are
