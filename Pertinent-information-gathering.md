@@ -25,7 +25,7 @@ The name itself suggest that kind of conveyor belts consists of the roller whose
 * Steel making 
 * Assembly line 
 
-
+![roller belt](https://user-images.githubusercontent.com/83597430/122098340-5b450700-ce2e-11eb-9107-f3cf11576cc0.jpeg)
 
 3) ### Gravity roller conveyor : 
 The most simplest type of the conveyor belt is gravity roller conveyor . It consists of the metal frame which holds the free rotating roller between them and by making the use of the gravity the load slides down over the rollers. The most important aspect of this conveyor belt is that it does not require any motor or driving force to move the load , they are light in weight and this makes it more economical. But the only disadvantage of belt is that it is not suited for heavy load. These belts are usually made up of steel , aluminum etc. Many times these conveyors are used temporarily as an alternative for heavy duty conveyors. They are mainly used in the warehouse or distribution centers . In most of the cases the diameter of roller is 1.5 to 3.5 inches.
