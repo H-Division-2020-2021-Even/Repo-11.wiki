@@ -40,7 +40,7 @@ The most simplest type of the conveyor belt is gravity roller conveyor . It cons
 1) ### Four bar linkage : 
 Four bar linkage plays the vital role in box transfer machine . Four bar linkage mechanism consists of joints and links connected to convert the input forces and movement to linear momentum . Linkage modeled as a network of rigid links and ideal joints is called a kinematic chain . The another feature of four bar linkage mechanism is that the direction of force (here circular motion ) is converted into linear motion . Though we connect four bar linkages together using pins , bolts ,nuts and loosely fitted rivets we have to ensure that connection between links are providing ideal movement like sliding , pure rotation .
 
-
+![1](https://user-images.githubusercontent.com/83597430/122099774-03a79b00-ce30-11eb-965d-b3699b8ff703.jpeg)
 
 2) ### Parallel motion linkage : 
 Parallel motion linkages or push/pull linkages use two fixed pivots to make the input and output travel in the same direction, through a link arm. Each fixed pivot has a moving pivot on either side, allowing the movement and power to go backwards and forwards. Changing the placing of the fixed pivots changes the amount of force exerted, while keeping the direction the same. For example, a toolbox with drawers opens up effectively using parallel motion linkages.
