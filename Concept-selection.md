@@ -30,13 +30,13 @@
 
 
 ## Justification
-1)cost - our one of main objective was to make a machine which  is affordable to small scale industries . So we gave that weightage to design considering the above point.We selected design 2 because it doesn't involve any costly components and the equipments are easily available alcompared to other design.
+1)cost - our one of main objective was to make a machine which  is affordable to small scale industries . So we gave that weightage to design considering the above point.We selected design 2 because it doesn't involve any costly components and the equipments are easily available all compared to other design.
 
-2)Safety- safety is a very important factor which should be kept in a mind while designing any machine .. Even though the box transfer machine is very safe to use  . We have given importance to safety alsoDesign 1 and design 2 is more safer to use ..so we have given good points to it.
+2)Safety- safety is a very important factor which should be kept in a mind while designing any machine .. Even though the box transfer machine is very safe to use  . We have given importance to safety also Design 1 and design 2 is more safer to use ..so we have given good points to it.
 
 3)Portability -  The portability of a machine is not an important factor because it is made to be deployed and installed in a industry for transfer of machine. So we have given low weightage to portability.
 
-4)Use of standard parts - Using standard parts for building any machine is very important to ensure long life and easy use of machine under different circumstances like temperature , pressure , heat , hammering etc . So we have given the weights according to it,So we have given points to the design according to the types of parts used and it's importance in mechanism.
+4)Use of standard parts - Using standard parts for building any machine is very important to ensure long life and easy use of machine under different circumstances like temperature , pressure , heat , hammering etc . So we have given the weights according to it, So we have given points to the design according to the types of parts used and it's importance in mechanism.
 
-5) Ease of use - The most important objective of this project is to do the job of transferring packages without any physical  effort . So the machine should be user friendly and don't require any higher technical knowledge to operate it .
+5)Ease of use - The most important objective of this project is to do the job of transferring packages without any physical  effort . So the machine should be user friendly and don't require any higher technical knowledge to operate it .
 We have given the points to the design keeping in mind the efforts or involvement of people in operating this machine
