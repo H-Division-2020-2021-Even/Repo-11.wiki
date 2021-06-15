@@ -17,6 +17,10 @@ Table with identified functions
 |3)Placing of the boxes in decided places||3)Completion|
 
 
+
+
+
+
 # Sub-systems identified
 1. Handle the box
 2. Box transfer
@@ -32,5 +36,6 @@ Table with identified functions
 
 # Concept generation
 concept 1:
-
+![d1](https://user-images.githubusercontent.com/83597430/122053677-95011800-ce04-11eb-892a-6f57a6f9ad2a.jpeg)
+concept 2:
 
