@@ -12,9 +12,9 @@
 |-----|---------|-------|
 |1.|Safety|7|
 |2.|Ease of use|8|
-|3.|Portability|3|
+|3.|Automation|5|
 |4.|Use of standard parts|6|
-|5.|cost|5|
+|5.|cost|7|
 
 # Pugh chart
 
@@ -22,9 +22,9 @@
 |-----------------|-------|--------|--------|--------|--------|
 |Safety|7|0|DATUM|-|--||
 |Ease of use|8|-|DATUM|-|--|
-|Portability|3|0|DATUM|--|--|
+|Portability|5|0|DATUM|--|--|
 |Use of standard parts|6|-|DATUM|++|++|
-|Cost|5|0|DATUM|--|--|
+|Cost|7|0|DATUM|--|--|
 |+ score||0|0|12|12|
 |- score||14|0|31|46|
 |Final score||-14|0|-19|-24|
