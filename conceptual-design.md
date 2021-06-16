@@ -38,7 +38,7 @@ concept 1:
 concept 2:
 ![c1 final](https://user-images.githubusercontent.com/83597430/122202732-f388cd80-ceba-11eb-903a-4cb79d2af277.jpeg)
 concept 3:
-![c2 ](https://user-images.githubusercontent.com/83597430/122057231-04c4d200-ce08-11eb-81e6-94d97db42fe7.jpeg)
+![final](https://user-images.githubusercontent.com/83597430/122222741-2ab5a980-ced0-11eb-8997-54fbbbb28910.jpeg)
 concept 4:
 ![c4 final](https://user-images.githubusercontent.com/83597430/122208800-66954280-cec1-11eb-9b68-315345effbf8.jpeg)
 
