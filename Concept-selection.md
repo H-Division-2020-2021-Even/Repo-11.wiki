@@ -45,4 +45,7 @@ We have given the points to the design keeping in mind the efforts or involvemen
 
 
 # Selected design
+![c3 sample](https://user-images.githubusercontent.com/83597430/122219214-d65cfa80-cecc-11eb-9d2e-c3f73095271f.jpeg)
+
+We have decided to continue our project with design 1 as a final model .. The design involves cheaper parts and mechanism which is cost efficient .It has less risk and it is very easy to use
 
