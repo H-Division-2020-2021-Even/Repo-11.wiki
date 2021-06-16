@@ -20,21 +20,20 @@
 ## 1.2 Basic Survey and requirements
 |SI.NO |Observation from Surveys |Requirements |
 |------|-------------------------|-------------|
-|1.|Weight of Machine| Easy to carry|
-|2.|No. of operations| The machine should work properly for at least 9 attempts|
-|3.|Cost | The machine should be built within budget|
-|4.|No.of boxes should it transfer |The machine should transfer at least 3-4 boxes at once|
-|5.|Materials to be used| Materials should be non toxic and light in weight|
+
+|1.|No. of operations| The machine should work properly for at least 9 attempts|
+|2.|Cost | The machine should be built within budget|
+|3.|No.of boxes should it transfer |The machine should transfer at least 3-4 boxes at once|
+|4.|Materials to be used| Materials should be non toxic and light in weight|
 
 
 ## 1.3 Identifying Client's Objectives 
 |SI.NO |Objectives |
 |------|-----------|
 |1.|Machine should be automatic|
-|2.|Machine must have 2-3 hrs of backup|
-|3.|User friendly-easy to use|
-|4.|The cost of the machine should be affordable|
-|5.|The machine should be safe to use|
+|2.|User friendly-easy to use|
+|3.|The cost of the machine should be affordable|
+|4.|The machine should be safe to use|
 
 ### Problem definition version 1.1 :-
 Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time, it should be non-portable with 2-3 hours of battery backup. 
