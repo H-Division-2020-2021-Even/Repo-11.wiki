@@ -34,9 +34,9 @@ Table with identified functions
 
 # Concept generation
 concept 1:
-![c1 final](https://user-images.githubusercontent.com/83597430/122202732-f388cd80-ceba-11eb-903a-4cb79d2af277.jpeg)
-concept 2:
 ![c3 sample](https://user-images.githubusercontent.com/83597430/122054917-bf070a00-ce05-11eb-90c0-8f71833c00d0.jpeg)
+concept 2:
+![c1 final](https://user-images.githubusercontent.com/83597430/122202732-f388cd80-ceba-11eb-903a-4cb79d2af277.jpeg)
 concept 3:
 ![c2 ](https://user-images.githubusercontent.com/83597430/122057231-04c4d200-ce08-11eb-81e6-94d97db42fe7.jpeg)
 concept 4:
