@@ -40,3 +40,9 @@
 
 5)Ease of use - The most important objective of this project is to do the job of transferring packages without any physical  effort . So the machine should be user friendly and don't require any higher technical knowledge to operate it .
 We have given the points to the design keeping in mind the efforts or involvement of people in operating this machine
+
+
+
+
+# Selected design
+
