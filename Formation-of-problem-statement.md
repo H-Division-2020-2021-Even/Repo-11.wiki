@@ -20,8 +20,7 @@
 ## 1.2 Basic Survey and requirements
 |SI.NO |Observation from Surveys |Requirements |
 |------|-------------------------|-------------|
-
-|1.|No. of operations| The machine should work properly for at least 9 attempts|
+|1.|No. of operations|The machine should work properly for at least 9 attempts|
 |2.|Cost | The machine should be built within budget|
 |3.|No.of boxes should it transfer |The machine should transfer at least 3-4 boxes at once|
 |4.|Materials to be used| Materials should be non toxic and light in weight|
