@@ -31,9 +31,7 @@
 |SI.NO |Objectives |
 |------|-----------|
 |1.|Machine should ne automatic|
-|2.|Machine should transfer 3-4 boxes in a minute|
-|3.|Machine should be fixed/non portable|
-|4.|Machine must have 2-3 hrs of backup|
+|2.|Machine must have 2-3 hrs of backup|
 
 ### Problem definition version 1.1 :-
 Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time, it should be non-portable with 2-3 hours of battery backup. 
@@ -46,6 +44,8 @@ Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time,
 |2.|The weight of the machine must be about 5 KG|
 |3.|The machine must have the capacity to transfer boxes of 5KG|
 |4.|The machine must not cost more than 4500|
+|5.|Machine should transfer 3-4 boxes in a minute|
+|6.|Machine should transfer 3-4 boxes in a minute|
 
 ### Problem definition version 1.2 :-
 Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time, it should be non-portable with 2-3 hours of battery backup. The machine must not exceed size of 5 cubic feet, weighing  about 5kg, having capacity of transferring the boxes of weighing 5kg and the budget to build the machine must not exceed 4500.
