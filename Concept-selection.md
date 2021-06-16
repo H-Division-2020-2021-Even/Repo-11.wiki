@@ -19,14 +19,14 @@
 
 |Design objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|7|0|DATUM|-|--||
-|Ease of use|8|-|DATUM|-|--|
-|Automation|3|0|DATUM|--|--|
-|Use of standard parts|6|-|DATUM|++|++|
-|Cost|5|0|DATUM|--|--|
-|+ score||0|0|12|12|
-|- score||14|0|31|46|
-|Final score||-14|0|-19|-24|
+|Safety|7|0|DATUM||--|
+|Ease of use|8|-|DATUM||--|
+|Automation|3|0|DATUM||--|
+|Use of standard parts|6|-|DATUM||++|
+|Cost|5|0|DATUM||--|
+|+ score||0|0||12|
+|- score||14|0||46|
+|Final score||-14|0||-24|
 
 
 ## Justification
@@ -34,7 +34,7 @@
 
 2)Safety- safety is a very important factor which should be kept in a mind while designing any machine .. Even though the box transfer machine is very safe to use  . We have given importance to safety also Design 1 and design 2 is more safer to use ..so we have given good points to it.
 
-3)Portability -  The portability of a machine is not an important factor because it is made to be deployed and installed in a industry for transfer of machine. So we have given low weightage to portability.
+3)Automation -  The customers demand the machine to be automatic so that their work finishes faster with less involvement of human labours .So we have tried to build machine where the process gets completed automatically with required time delay and  speed. So we have given more points to design no 4 as it involves a robotic arm which does the work automatically.
 
 4)Use of standard parts - Using standard parts for building any machine is very important to ensure long life and easy use of machine under different circumstances like temperature , pressure , heat , hammering etc . So we have given the weights according to it, So we have given points to the design according to the types of parts used and it's importance in mechanism.
 
