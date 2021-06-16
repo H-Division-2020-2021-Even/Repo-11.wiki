@@ -8,8 +8,8 @@
 |------|----------|-------|-----------------------------|
 |1.|What should be the dimension of Machine?|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft| Constraint|
 |2.|Should the machine be automatic or manual?|Automatic |Objective|
-|3.|How many boxes it should transfer within a minute? |3-4 boxes| Objective|
-|4.|Sould the machine be portable?|The machine should be fixed| Objective|
+|3.|How many boxes it should transfer within a minute? |3-4 boxes| Constrain|
+|4.|Sould the machine be portable?|The machine should be fixed| Constrain|
 |5.|What must be the weight of the machine?|5KG | Constraint|
 |6.|What is the maximum weight of the box that it can transfer?| 500-1000 grams|  Constraint|
 |7.|What should be the battery backup of the machine?|2-3 hrs| Objective|
@@ -55,7 +55,7 @@ Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time,
 |SI.NO |Functions|
 |------|---------|
 |1.|Transferring of boxes|
-|2.|Boxes are to be transferred without any damage|
+|2.|Box handling |
 |3.|Indication after completion of each cycle of box transfer|
  
 ### Problem definition version 1.3 :-
