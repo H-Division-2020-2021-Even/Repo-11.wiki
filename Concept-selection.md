@@ -11,7 +11,7 @@
 |-----|---------|-------|
 |1.|Safety|7|
 |2.|Ease of use|8|
-|3.|Portability|3|
+|3.|Automation|3|
 |4.|Use of standard parts|6|
 |5.|cost|5|
 
@@ -21,7 +21,7 @@
 |-----------------|-------|--------|--------|--------|--------|
 |Safety|7|0|DATUM|-|--||
 |Ease of use|8|-|DATUM|-|--|
-|Portability|3|0|DATUM|--|--|
+|Automation|3|0|DATUM|--|--|
 |Use of standard parts|6|-|DATUM|++|++|
 |Cost|5|0|DATUM|--|--|
 |+ score||0|0|12|12|
