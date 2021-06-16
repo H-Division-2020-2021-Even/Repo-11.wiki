@@ -30,7 +30,7 @@
 ## 1.3 Identifying Client's Objectives 
 |SI.NO |Objectives |
 |------|-----------|
-|1.|Machine should ne automatic|
+|1.|Machine should be automatic|
 |2.|Machine must have 2-3 hrs of backup|
 
 ### Problem definition version 1.1 :-
