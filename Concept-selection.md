@@ -19,14 +19,14 @@
 
 |Design objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|7|+|DATUM||+|
-|Ease of use|8|+|DATUM||+|
-|Automation|5|-|DATUM||++|
-|Use of standard parts|6|0|DATUM||0|
-|Cost|7|++|DATUM||--|
-|+ score||29|0||25|
-|- score||-5|0||-14|
-|Final score||24|0||11|
+|Safety|7|+|DATUM|+|+|
+|Ease of use|8|+|DATUM|0|+|
+|Automation|5|-|DATUM|+|++|
+|Use of standard parts|6|0|DATUM|+|0|
+|Cost|7|++|DATUM|-|--|
+|+ score||29|0|18|25|
+|- score||-5|0|-7|-14|
+|Final score||24|11||11|
 
 
 ## Justification
