@@ -26,7 +26,7 @@
 |Cost|7|++|DATUM|-|--|
 |+ score||29|0|18|25|
 |- score||-5|0|-7|-14|
-|Final score||24|11||11|
+|Final score||24|0|11|11|
 
 
 ## Justification
