@@ -38,7 +38,7 @@ Table with identified functions
 
 # Concept generation
 concept 1:
-![cd 1](https://user-images.githubusercontent.com/83597430/122069244-a7824e00-ce12-11eb-9b9f-507581bb669b.jpeg)
+![c1 final](https://user-images.githubusercontent.com/83597430/122202732-f388cd80-ceba-11eb-903a-4cb79d2af277.jpeg)
 concept 2:
 ![c3 sample](https://user-images.githubusercontent.com/83597430/122054917-bf070a00-ce05-11eb-90c0-8f71833c00d0.jpeg)
 concept 3:
