@@ -12,9 +12,8 @@
 |4.|Sould the machine be portable?|The machine should be fixed| Constrain|
 |5.|What must be the weight of the machine?|5KG | Constraint|
 |6.|What is the maximum weight of the box that it can transfer?| 500-1000 grams|  Constraint|
-|7.|What should be the battery backup of the machine?|2-3 hrs| Objective|
-|8.|How much the machine should cost?|3500-4500| Constraint|
-|9.|What other features are expected?|Signal indication after completion of one cycle| Function|
+|7.|How much the machine should cost?|3500-4500| Constraint|
+|8.|What other features are expected?|Signal indication after completion of one cycle| Function|
 
 
 ## 1.2 Basic Survey and requirements
@@ -33,9 +32,10 @@
 |2.|User friendly-easy to use|
 |3.|The cost of the machine should be affordable|
 |4.|The machine should be safe to use|
+|5.|Using of the standard parts for long life|
 
 ### Problem definition version 1.1 :-
-Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time, it should be non-portable with 2-3 hours of battery backup. 
+Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time and standard parts should be used for long life. 
 
 
 ## 1.4 Identify constraints
@@ -47,7 +47,7 @@ Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time,
 |4.|Machine should transfer 3-4 boxes in a minute|
 
 ### Problem definition version 1.2 :-
-Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time, it should be non-portable with 2-3 hours of battery backup. The machine must not exceed size of 5 cubic feet and the budget to build the machine must not exceed 4500.
+Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time and standard parts should be used for long life. The machine must not exceed size of 5 cubic feet and the budget to build the machine must not exceed 4500.
 
 
 ## 1.5 Establish Functions
@@ -58,4 +58,4 @@ Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time,
 |3.|Indication after completion of each cycle of box transfer|
  
 ### Problem definition version 1.3 :-
-Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time, it should be non-portable with 2-3 hours of battery backup. The machine must not exceed size of 5 cubic feet, weighing  about 5kg, and the budget to build the machine must not exceed 4500. The machine should transfer the boxes without damaging them and must indicate after of each cycle of transferring the boxes.
+Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time and standard parts should be used for long life. The machine must not exceed size of 5 cubic feet, weighing  about 5kg, and the budget to build the machine must not exceed 4500. The machine should transfer the boxes without damaging them and must indicate after of each cycle of transferring the boxes.
