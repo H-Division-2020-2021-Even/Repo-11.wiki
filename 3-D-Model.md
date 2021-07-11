@@ -15,3 +15,4 @@
 ## 7)Vertical support
 ![Vertical support](https://user-images.githubusercontent.com/83597430/125204433-f6e55e00-e29a-11eb-936d-242b6eeea003.png)
 ## 8)Model frame
+![model frame](https://user-images.githubusercontent.com/83597430/125204562-8e4ab100-e29b-11eb-88e3-59fc74f7798b.png)
