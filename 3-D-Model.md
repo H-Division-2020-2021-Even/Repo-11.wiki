@@ -18,3 +18,4 @@
 ![Model frame](https://user-images.githubusercontent.com/83597430/125204844-d74f3500-e29c-11eb-9faa-ed63d4738180.png)
 ## 9)DC Motor
 ![Dc motor](https://user-images.githubusercontent.com/83597430/125204919-314ffa80-e29d-11eb-8fec-8d95168e5cb2.png)
+## 10)Final Model
