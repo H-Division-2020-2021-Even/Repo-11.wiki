@@ -4,8 +4,7 @@
 ![handling the boxes subsystem 1](https://user-images.githubusercontent.com/83597430/125203272-60626e00-e295-11eb-9006-91c9df519209.png)
 
 ### 2.Box transferring
-
-Image 
+![box transferring subsystem 2](https://user-images.githubusercontent.com/83597430/125203281-66f0e580-e295-11eb-8f9b-aedf3492a869.png)
 
 ### 3.Indication 
 
