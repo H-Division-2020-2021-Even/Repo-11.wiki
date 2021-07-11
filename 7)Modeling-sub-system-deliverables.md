@@ -30,6 +30,9 @@
 ![indication subsystem 3](https://user-images.githubusercontent.com/83597430/125203292-6f492080-e295-11eb-8cb5-673b1bc2b845.png)
 
 # 4. BILL OF MATERIALS
+## 1)Handling the boxes
+|SL no|Part name|Materials with which it is made up of|Specifications of the part|Quantity required|Fabrications process if needed|
+|-----|---------|-------------------------------------|--------------------------|-----------------|------------------------------|
 
 
 
