@@ -18,4 +18,8 @@
 |4.|Link 4|Acrylic sheet|-|1|Cutting and bending|
 |5.|Link 5|Acrylic sheet|-|2|Cutting and bending|
 |6.|Vertical support|Acrylic sheet|-|1|Cutting and bending|
+|1.|Transferring frame|Acrylic sheet|-|1|Cutting and bending|
+|2.|Metal Frame|Acrlic sheet|-|1|cutting and bending|
+|3.|DC Motor|-|35 rpm|1|-|
+
 
