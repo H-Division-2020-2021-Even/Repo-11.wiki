@@ -12,3 +12,10 @@
 
 |SL no|Part name|Materials with which it is made up of|Specifications of the part|Quantity required|Fabrications process if needed|
 |-----|---------|-------------------------------------|--------------------------|-----------------|------------------------------|
+|1.|Link 1|Acrylic sheet|-|2|Cutting and bending|
+|2.|Link 2|Acrylic sheet|-|2|Cutting and bending|
+|3.|Link 3|Acrylic sheet|-|2|Cutting and bending|
+|4.|Link 4|Acrylic sheet|-|1|Cutting and bending|
+|5.|Link 5|Acrylic sheet|-|2|Cutting and bending|
+|6.|Vertical support|Acrylic sheet|-|1|Cutting and bending|
+
