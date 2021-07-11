@@ -20,3 +20,4 @@
 ![Dc motor](https://user-images.githubusercontent.com/83597430/125204919-314ffa80-e29d-11eb-8fec-8d95168e5cb2.png)
 ## 10)Final Model
 ![Final model](https://user-images.githubusercontent.com/83597430/125204970-7d02a400-e29d-11eb-9e82-e377958a99af.png)
+
