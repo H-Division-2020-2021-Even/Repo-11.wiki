@@ -18,8 +18,15 @@
 |4.|Link 4|Acrylic sheet|-|1|Cutting and bending|
 |5.|Link 5|Acrylic sheet|-|2|Cutting and bending|
 |6.|Vertical support|Acrylic sheet|-|1|Cutting and bending|
-|1.|Transferring frame|Acrylic sheet|-|1|Cutting and bending|
-|2.|Metal Frame|Acrlic sheet|-|1|cutting and bending|
-|3.|DC Motor|-|35 rpm|1|-|
+|7.|Transferring frame|Acrylic sheet|-|1|Cutting and bending|
+|8.|Metal Frame|Acrlic sheet|-|1|cutting and bending|
+|9.|DC Motor|-|35 rpm|1|-|
+|10.|Arduino|-|Arduino Uno R3|1|-|
+|11.|sensors|-|Pir sensors|2|-|
+|12.|Resistor|-|18 Kilo ohm|1|-|
+|13.|Transistor|-|Nmos(MOSFET)|1|-|
+|14.|LED Bulb|-|Red colour|1|-|
+|15.|LED Bulb|-|Green colour|1|-|
+|16.|Diode|-|-|1|-|
 
 
