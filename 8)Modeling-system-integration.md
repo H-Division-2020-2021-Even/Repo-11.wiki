@@ -5,6 +5,8 @@
 
 # FLOWCHART
 
+![](https://github.com/H-Division-2020-2021-Even/Repo-11/blob/3452a52f48153bb263055840b8310f4e00173eb6/final.jpeg)
+
 
 
 # FINAL INTEGRATED CIRCUIT
