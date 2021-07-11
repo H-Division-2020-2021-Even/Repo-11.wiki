@@ -41,6 +41,14 @@
 |5.|Link 5|Acrylic sheet|-|2|Cutting and bending|
 |6.|Vertical support|Acrylic sheet|-|1|Cutting and bending|
 
+## 2)Tranferring boxes
+|SL no|Part name|Materials with which it is made up of|Specifications of the part|Quantity required|Fabrications process if needed|
+|-----|---------|-------------------------------------|--------------------------|-----------------|------------------------------|
+|1.|Transferring frame|Acrylic sheet|-|1|Cutting and bending|
+|2.|Metal Frame|Acrlic sheet|-|1|cutting and bending|
+|3.|DC Motor|-|35 rpm|1|-|
+
+
 
 
 
