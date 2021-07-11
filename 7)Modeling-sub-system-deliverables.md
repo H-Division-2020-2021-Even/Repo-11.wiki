@@ -1,4 +1,4 @@
-# 3D MODEL OF SUBSYSTEMS
+# 1. 3D MODEL OF SUBSYSTEMS
 
 ## 1)Link 1
 ![Link 1](https://user-images.githubusercontent.com/83597430/125204236-e84a7700-e299-11eb-8ed5-2f2e6edc53a0.png)
@@ -18,10 +18,8 @@
 ![Model frame](https://user-images.githubusercontent.com/83597430/125204844-d74f3500-e29c-11eb-9faa-ed63d4738180.png)
 ## 9)DC Motor
 ![Dc motor](https://user-images.githubusercontent.com/83597430/125204919-314ffa80-e29d-11eb-8fec-8d95168e5cb2.png)
-## 10)Final Model
-![Final model](https://user-images.githubusercontent.com/83597430/125204970-7d02a400-e29d-11eb-9e82-e377958a99af.png)
 
-# CIRCUIT DIAGRAM
+# 3. CIRCUIT DIAGRAM
 ## 1)Handling the boxes
 ![handling the boxes subsystem 1](https://user-images.githubusercontent.com/83597430/125203272-60626e00-e295-11eb-9006-91c9df519209.png)
 
@@ -30,6 +28,9 @@
 
 ## 3.Indication 
 ![indication subsystem 3](https://user-images.githubusercontent.com/83597430/125203292-6f492080-e295-11eb-8cb5-673b1bc2b845.png)
+
+# 4. BILL OF MATERIALS
+
 
 
 
