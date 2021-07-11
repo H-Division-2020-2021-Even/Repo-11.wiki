@@ -20,6 +20,14 @@
 ## 4)DC Motor
 ![Dc motor](https://user-images.githubusercontent.com/83597430/125204919-314ffa80-e29d-11eb-8fec-8d95168e5cb2.png)
 
+# 2. FLOWCHART
+## 1)Handling the boxes
+
+## 2)Transferring the boxes
+
+## 3)Indication unit
+
+
 # 3. CIRCUIT DIAGRAM
 ## 1)Handling the boxes
 ![handling the boxes subsystem 1](https://user-images.githubusercontent.com/83597430/125203272-60626e00-e295-11eb-9006-91c9df519209.png)
