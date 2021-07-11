@@ -1,4 +1,4 @@
-## 3-d Model of sub systems
+### 3-d Model of sub systems
 
 ### 1)Link 1
 ![Link 1](https://user-images.githubusercontent.com/83597430/125204236-e84a7700-e299-11eb-8ed5-2f2e6edc53a0.png)
@@ -12,3 +12,4 @@
 ![Link 5](https://user-images.githubusercontent.com/83597430/125204270-0ca65380-e29a-11eb-9722-94eeae752dc6.png)
 ## 6)Transferring frame
 ![Transferring frame](https://user-images.githubusercontent.com/83597430/125204426-efbe5000-e29a-11eb-9f6d-21214aecb121.png)
+## 7)Vertical support
