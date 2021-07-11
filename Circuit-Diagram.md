@@ -11,4 +11,4 @@
 
 ### 4.Final integrated circuit
 
-Image
+![box transfer machine](https://user-images.githubusercontent.com/83597430/125203306-7b34e280-e295-11eb-8d47-0548b34d14f2.png)
