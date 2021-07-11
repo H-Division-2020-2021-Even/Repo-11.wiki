@@ -48,6 +48,17 @@
 |2.|Metal Frame|Acrlic sheet|-|1|cutting and bending|
 |3.|DC Motor|-|35 rpm|1|-|
 
+## 3)Indication unit
+|SL no|Part name|Materials with which it is made up of|Specifications of the part|Quantity required|Fabrications process if needed|
+|-----|---------|-------------------------------------|--------------------------|-----------------|------------------------------|
+|1.|Arduino|-|Arduino Uno R3|1|-|
+|2.|sensors|-|Pir sensors|2|-|
+|3.|Resistor|-|18 Kilo ohm|1|-|
+|4.|Transistor|-|Nmos(MOSFET)|1|-|
+|5.|LED Bulb|-|Red colour|1|-|
+|6.|LED Bulb|-|Green colour|1|-|
+|7.|Diode|-|-|1|-|
+
 
 
 
