@@ -33,6 +33,8 @@
 ## 1)Handling the boxes
 |SL no|Part name|Materials with which it is made up of|Specifications of the part|Quantity required|Fabrications process if needed|
 |-----|---------|-------------------------------------|--------------------------|-----------------|------------------------------|
+|1.|Frame|Metal sheet|-|1|Cutting and bending|
+
 
 
 
