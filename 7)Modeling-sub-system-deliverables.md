@@ -24,6 +24,7 @@
 ## 1)Led 
 ![led light](https://user-images.githubusercontent.com/83597430/125227355-646fa980-e2f0-11eb-9641-79eb1a7cf78c.png)
 ## 2)Slide Switch
+![Slide switch](https://user-images.githubusercontent.com/83597430/125227405-7a7d6a00-e2f0-11eb-86f2-7b64edc5692f.png)
 
 # 2. FLOWCHART
 ## 1)Handling the boxes
