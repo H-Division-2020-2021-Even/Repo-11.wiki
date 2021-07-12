@@ -23,6 +23,8 @@
 ## Indication 
 ## 1)Led 
 ![led light](https://user-images.githubusercontent.com/83597430/125227355-646fa980-e2f0-11eb-9641-79eb1a7cf78c.png)
+## 2)Slide Switch
+
 # 2. FLOWCHART
 ## 1)Handling the boxes
 ![](https://github.com/H-Division-2020-2021-Even/Repo-11/blob/3452a52f48153bb263055840b8310f4e00173eb6/box%20handling.jpeg)
