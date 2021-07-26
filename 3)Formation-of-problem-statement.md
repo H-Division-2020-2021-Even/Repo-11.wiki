@@ -1,6 +1,6 @@
 # Need statement:
 
-### RM is a packaging industry looking for a solution to transfer the boxes periodically from one place to another
+### RM is in a packaging industry looking for a solution to transfer the boxes periodically from one place to another
 
 ### 1.1 Question and answer
 
