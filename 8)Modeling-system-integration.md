@@ -25,7 +25,7 @@
 |5.|Link 5|Acrylic sheet|-|2|Cutting and bending|
 |6.|Vertical support|Acrylic sheet|-|1|Cutting and bending|
 |7.|Transferring frame|Acrylic sheet|-|1|Cutting and bending|
-|8.|Metal Frame|Acrlic sheet|-|1|cutting and bending|
+|8.|Frame|Acrylic sheet|-|1|cutting and bending|
 |9.|DC Motor|-|35 rpm|1|-|
 |10.|Arduino|-|Arduino Uno R3|1|-|
 |11.|sensors|-|Pir sensors|2|-|
