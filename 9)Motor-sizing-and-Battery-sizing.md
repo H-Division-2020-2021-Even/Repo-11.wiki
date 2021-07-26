@@ -1,6 +1,6 @@
 MOTOR AND BATTERY SIZING 
 # Battery sizing 
-|SL.NO| Components |voltage|Quantity |Current consumed by per components| Total capacity|
+|SL.NO| Components |quantity|voltage|Current consumed by per components| Total capacity|
 |-----|------------|-------|---------|----------------------------------|---------------|
 |1.|DC motor|1|5V|300mA|300mA|
 |2.|Arduino|1|5V|100mA|100mA|
