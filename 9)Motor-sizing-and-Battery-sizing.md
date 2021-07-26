@@ -12,7 +12,7 @@ MOTOR AND BATTERY SIZING
 * > for 5V
 * > current drawn= 100+300+10+40+0.02+500=950.02mA
 * > FOS=1.2
-* > total current=FOS*current drawn= 1.2*950=1.140A
+* > total current=FOS * current drawn= 1.2*950=1.140A
 * > no of hours=0.5hr
 * > required Ah=no of hrs* total current=5*1.140=5.7Ah
 * > therefore, we require 5.7 Ah 5V battery to run our device for 5hrs.
