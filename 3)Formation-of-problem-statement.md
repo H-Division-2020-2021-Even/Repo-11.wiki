@@ -8,7 +8,7 @@
 |------|----------|-------|-----------------------------|
 |1.|What should be the dimension of Machine?|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft| Constraint|
 |2.|Should the machine be automatic or manual?|Automatic |Constrains|
-|3.|How many boxes it should transfer within a minute? |3-4 boxes| Objective|
+|3.|How many boxes it should transfer within a minute? |5-6 boxes| Objective|
 |4.|Sould the machine be portable?|The machine should be fixed| Constrain|
 |5.|What must be the weight of the machine?|5KG | Constraint|
 |6.|What is the maximum weight of the box that it can transfer?| 500-1000 grams|  Constraint|
@@ -21,7 +21,7 @@
 |------|-------------------------|-------------|
 |1.|No. of operations|The machine should work properly for at least 9 attempts|
 |2.|Cost | The machine should be built within budget|
-|3.|No.of boxes should it transfer |The machine should transfer at least 3-4 boxes at once|
+|3.|No.of boxes should it transfer |The machine should transfer at least 5-6 boxes at once|
 |4.|Materials to be used| Materials should be non toxic and light in weight|
 
 
@@ -35,7 +35,7 @@
 |5.|Using of the standard parts for long life|
 
 ### Problem definition version 1.1 :-
-Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time and standard parts should be used for long life. 
+Design a automatic box transfer machine, Which can transfer 5-6 boxes at a time and standard parts should be used for long life. 
 
 
 ## 1.4 Identify constraints
@@ -44,10 +44,10 @@ Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time 
 |1.|The machine must be of size 5 cubic feet|
 |2.|The weight of the machine must be about 5 KG|
 |3.|The machine must not cost more than 4500|
-|4.|Machine should transfer 3-4 boxes in a minute|
+|4.|Machine should transfer 5-6 boxes in a minute|
 
 ### Problem definition version 1.2 :-
-Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time and standard parts should be used for long life. The machine must not exceed size of 5 cubic feet and the budget to build the machine must not exceed 4500.
+Design a automatic box transfer machine, Which can transfer 5-6 boxes at a time and standard parts should be used for long life. The machine must not exceed size of 5 cubic feet and the budget to build the machine must not exceed 4500.
 
 
 ## 1.5 Establish Functions
@@ -58,4 +58,4 @@ Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time 
 |3.|Indication after completion of each cycle of box transfer|
  
 ### Problem definition version 1.3 :-
-Design a automatic box transfer machine, Which can transfer 3-4 boxes at a time and standard parts should be used for long life. The machine must not exceed size of 5 cubic feet, weighing  about 5kg, and the budget to build the machine must not exceed 4500. The machine should transfer the boxes without damaging them and must indicate after of each cycle of transferring the boxes.
+Design a automatic box transfer machine, Which can transfer 5-6 boxes at a time and standard parts should be used for long life. The machine must not exceed size of 5 cubic feet, weighing  about 5kg, and the budget to build the machine must not exceed 4500. The machine should transfer the boxes without damaging them and must indicate after of each cycle of transferring the boxes.
